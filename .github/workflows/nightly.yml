@@ -17,6 +17,8 @@ on:
   schedule:
     - cron: '30 14 * * 1-5'   # 20:00 IST Mon-Fri (GitHub often starts scheduled jobs hours late)
     - cron: '30 18 * * 1-5'   # 00:00 IST retry - does nothing if the session is already published
+    - cron: '0 8 * * 2-6'     # 13:30 IST Tue-Sat daytime retry for the previous evening's session (before the 19:15 cutoff
+                              #  the expected session is the previous trading day); does nothing if it is already published
   workflow_dispatch:
   push:
     branches: [main]
