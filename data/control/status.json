@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-05T03:32:04+05:30",
+  "lastRun": "2026-12-05T14:09:50+05:30",
   "result": "PUBLISHED",
-  "datasetId": "2026-12-04-r1",
+  "datasetId": "2026-12-04-r2",
   "latestCompletedSession": "2026-12-04",
   "summary": {
     "requested": 63,
@@ -10,6 +10,6 @@
     "excluded": 0,
     "quarantined": 0
   },
-  "message": "published 2026-12-04-r1 (PASS); retention kept 10, removed 1",
+  "message": "published 2026-12-04-r2 (PASS); retention kept 10, removed 1",
   "liveVerify": "PENDING"
 }

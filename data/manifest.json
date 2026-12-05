@@ -1,11 +1,11 @@
 {
   "contract": "alphadesk-eod2/3",
   "dataset": "EOD2",
-  "datasetId": "2026-12-04-r1",
+  "datasetId": "2026-12-04-r2",
   "datasetHash": "54d17126768c389ea40bba096d4fb1a5e4d886491a89b77a187854e09a7e4cda",
   "policyHash": "864aea338e462514dcc25f8a1f6c10a93f1363fdc476a407e29080b431d1eed9",
-  "snapshotBase": "snapshots/2026-12-04-r1/",
-  "createdAt": "2026-12-05T03:32:04+05:30",
+  "snapshotBase": "snapshots/2026-12-04-r2/",
+  "createdAt": "2026-12-05T14:09:49+05:30",
   "exporterVersion": "3.0.0",
   "latestSession": "2026-12-04",
   "latestCompletedSession": "2026-12-04",
@@ -194,8 +194,8 @@
       "first": "2022-02-07",
       "last": "2026-12-04",
       "firstObservedDate": "2022-02-07",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2022-02-07",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -222,8 +222,8 @@
           "provenance": "migrated-v2-2026-09-11"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2022-02-07"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2022-02-07"
         }
       ]
     },
@@ -874,8 +874,8 @@
       "first": "2022-08-12",
       "last": "2026-12-04",
       "firstObservedDate": "2022-08-10",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2022-08-10",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -897,8 +897,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2022-08-12"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2022-08-10"
         }
       ]
     },
@@ -912,8 +912,8 @@
       "first": "2021-12-29",
       "last": "2026-12-04",
       "firstObservedDate": "2021-12-29",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2021-12-29",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -945,8 +945,8 @@
           "provenance": "migrated-v2-2026-09-11"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2021-12-29"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2021-12-29"
         }
       ]
     },
@@ -1280,8 +1280,8 @@
       "first": "2023-02-21",
       "last": "2026-12-04",
       "firstObservedDate": "2023-02-21",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2023-02-21",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -1303,8 +1303,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2023-02-21"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2023-02-21"
         }
       ]
     },
@@ -1430,8 +1430,8 @@
       "first": "2024-05-28",
       "last": "2026-12-04",
       "firstObservedDate": "2024-05-28",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2024-05-28",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -1452,8 +1452,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2024-05-28"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2024-05-28"
         }
       ]
     },
@@ -1540,8 +1540,8 @@
       "first": "2021-12-29",
       "last": "2026-12-04",
       "firstObservedDate": "2021-12-29",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2021-12-29",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -1563,8 +1563,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2021-12-29"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2021-12-29"
         }
       ],
       "noTradeDays": [
@@ -1616,8 +1616,8 @@
       "first": "2025-10-16",
       "last": "2026-12-04",
       "firstObservedDate": "2025-10-16",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2025-10-16",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -1636,8 +1636,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2025-10-16"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2025-10-16"
         }
       ]
     },
@@ -1651,8 +1651,8 @@
       "first": "2022-04-08",
       "last": "2026-12-04",
       "firstObservedDate": "2022-04-08",
-      "listingDate": null,
-      "listingDateSource": "none",
+      "listingDate": "2022-04-08",
+      "listingDateSource": "registry-evidence",
       "fields": [
         "date",
         "open",
@@ -1671,8 +1671,8 @@
           "code": "ISIN_MISSING"
         },
         {
-          "code": "LISTING_DATE_UNVERIFIED",
-          "firstObservedDate": "2022-04-08"
+          "code": "NOT_YET_LISTED",
+          "listingDate": "2022-04-08"
         }
       ],
       "noTradeDays": [
