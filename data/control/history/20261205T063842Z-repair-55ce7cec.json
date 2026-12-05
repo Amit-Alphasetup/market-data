@@ -5,5 +5,8 @@
   "createdBy": "panel",
   "args": {
     "symbol": "MOM30IETF"
-  }
+  },
+  "result": "ERROR",
+  "message": "FileNotFoundError: EOD2 daily folder not found: C:\\dev\\eod2\\src\\eod2_data/daily",
+  "finishedAt": "2026-12-05T12:10:15+05:30"
 }
