@@ -118,6 +118,9 @@ jobs:
           PYTHONUTF8: '1'
           PYTHONPATH: src
           DATAOPS_LAYOUT: ${{ runner.temp }}/eod2_layout_ci.json
+          # repair / rebuild_missing / diagnose read ctx.eod2_root (default is the laptop path C:\dev\eod2\...);
+          # point it at this runner's restored archive, or every control-panel request fails with "daily folder not found"
+          DATAOPS_EOD2_ROOT: ${{ github.workspace }}/eod2/src/eod2_data
           DATAOPS_LOCK_FILE: ${{ runner.temp }}/dataops.lock
 
       - name: Show EOD2 update log
