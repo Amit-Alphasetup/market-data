@@ -1,0 +1,10 @@
+{
+  "id": "f616b1b0-f103-4ca6-9a40-737b0933b719",
+  "type": "rebuild_missing",
+  "createdAt": "2026-12-06T01:01:00Z",
+  "createdBy": "panel",
+  "args": {},
+  "result": "OK",
+  "message": "rebuild-missing: 0 instrument(s) attempted; new export 2026-12-04-r3 (PUBLISHABLE)\npublished 2026-12-04-r3",
+  "finishedAt": "2026-12-06T06:32:41+05:30"
+}
