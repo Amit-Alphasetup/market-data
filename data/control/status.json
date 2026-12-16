@@ -1,15 +1,15 @@
 {
-  "lastRun": "2026-12-15T19:50:20+05:30",
+  "lastRun": "2026-12-17T00:17:40+05:30",
   "result": "PUBLISHED",
-  "datasetId": "2026-12-15-r1",
-  "latestCompletedSession": "2026-12-15",
+  "datasetId": "2026-12-16-r1",
+  "latestCompletedSession": "2026-12-16",
   "summary": {
     "requested": 63,
     "ok": 7,
-    "warn": 56,
-    "excluded": 0,
+    "warn": 55,
+    "excluded": 1,
     "quarantined": 0
   },
-  "message": "published 2026-12-15-r1 (PASS); retention kept 10, removed 1",
-  "liveVerify": "OK"
+  "message": "published 2026-12-16-r1 (PARTIAL); retention kept 10, removed 1",
+  "liveVerify": "PENDING"
 }
