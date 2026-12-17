@@ -374,6 +374,26 @@ def test_renamed_symbol_resolves_through_its_alias(tmp_path):
     assert "AAA" in res.files
 
 
+def test_renamed_file_resolves_through_a_pinned_eod2file(tmp_path):
+    """2026-12-16: NSE renamed MOM100 -> MOMID100 and the mirror's mom100.csv became momid100.csv (full history kept).
+    The registry keeps symbol MOM100 (AlphaDesk and MomentumDesk read etf/MOM100.json) and pins eod2File to the new file."""
+    w = World(tmp_path)
+    rows = copy.deepcopy(w.etf_rows)
+    rows["newaaa"] = rows.pop("aaa")
+    reg = make_registry()
+    reg["instruments"][0]["eod2File"] = "newaaa.csv"
+    res, _ = build(tmp_path, w, reg, etf_rows=rows)
+    assert "AAA" in res.files and "AAA" not in res.excluded
+    assert res.files["AAA"]["path"] == "etf/AAA.json"
+
+
+def test_pinned_eod2file_that_is_missing_is_excluded(tmp_path):
+    reg = make_registry()
+    reg["instruments"][0]["eod2File"] = "gone.csv"
+    res, _ = build(tmp_path, reg=reg)
+    assert res.excluded["AAA"]["code"] == "NOT_IN_EOD2" and "gone.csv" in res.excluded["AAA"]["detail"]
+
+
 def test_symbol_not_in_eod2_is_excluded(tmp_path):
     reg = make_registry(etfs=("AAA", "BBB", "CCC", "ZZZ"))
     res, _ = build(tmp_path, reg=reg)

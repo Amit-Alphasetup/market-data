@@ -833,7 +833,7 @@
       "listingDateEvidence": null,
       "delistingDate": null,
       "aliases": [],
-      "eod2File": null,
+      "eod2File": "momid100.csv",
       "historyStart": null,
       "enabled": true
     },
